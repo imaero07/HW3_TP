@@ -18,7 +18,7 @@ case "$1" in
     docker run -v $(pwd)/data:/data reporter
     ;;
   structure)
-    tree .
+    find .
     ;;
   clear_data)
     rm -f data/*.csv
